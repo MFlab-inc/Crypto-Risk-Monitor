@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-11-30T13:48:09+09:00",
-    "generated_intraday": "2026-12-01T00:58:02+09:00",
-    "generated_calendar": "2026-12-01T00:58:02+09:00",
+    "generated_intraday": "2026-12-01T01:00:04+09:00",
+    "generated_calendar": "2026-12-01T01:00:04+09:00",
     "session_date": "2026-11-29",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 104.45,
-      "change": 0.44,
-      "change_pct": 0.42
+      "value": 104.48,
+      "change": 0.47,
+      "change_pct": 0.45
     },
     "us10y": {
       "value": 4.976,
@@ -82,9 +82,9 @@
       "change_pct": 0.81
     },
     "vix": {
-      "value": 23.4,
-      "change": -0.41,
-      "change_pct": -1.72
+      "value": 23.32,
+      "change": -0.49,
+      "change_pct": -2.06
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 58865.2,
+        "price": 58913.09,
         "range_today": 2188.91,
         "range_vs_adr": 0.696,
         "spike_flag": false,
-        "updated_at": "2026-12-01T00:58:02+09:00"
+        "updated_at": "2026-12-01T01:00:04+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1636.28,
+        "price": 1635.25,
         "range_today": 70.77,
         "range_vs_adr": 0.661,
         "spike_flag": false,
-        "updated_at": "2026-12-01T00:58:02+09:00"
+        "updated_at": "2026-12-01T01:00:04+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 551.2,
+        "price": 550.99,
         "range_today": 13.4,
         "range_vs_adr": 0.48,
         "spike_flag": false,
-        "updated_at": "2026-12-01T00:58:02+09:00"
+        "updated_at": "2026-12-01T01:00:04+09:00"
       },
       "events": {
         "in_event_window": false,
