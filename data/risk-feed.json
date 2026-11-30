@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-01T01:15:17+09:00",
-    "generated_intraday": "2026-12-01T03:29:02+09:00",
-    "generated_calendar": "2026-12-01T03:29:02+09:00",
+    "generated_intraday": "2026-12-01T03:35:08+09:00",
+    "generated_calendar": "2026-12-01T03:35:08+09:00",
     "session_date": "2026-11-29",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,19 +72,19 @@
   },
   "market": {
     "dxy": {
-      "value": 104.47,
-      "change": 0.46,
-      "change_pct": 0.44
+      "value": 104.45,
+      "change": 0.44,
+      "change_pct": 0.42
     },
     "us10y": {
-      "value": 4.952,
-      "change": 0.016,
-      "change_pct": 0.32
+      "value": 4.949,
+      "change": 0.013,
+      "change_pct": 0.26
     },
     "vix": {
-      "value": 22.1,
-      "change": -1.71,
-      "change_pct": -7.18
+      "value": 21.88,
+      "change": -1.93,
+      "change_pct": -8.11
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 58511.11,
-        "range_today": 2188.91,
-        "range_vs_adr": 0.696,
+        "price": 58359.64,
+        "range_today": 2344.01,
+        "range_vs_adr": 0.745,
         "spike_flag": false,
-        "updated_at": "2026-12-01T03:29:02+09:00"
+        "updated_at": "2026-12-01T03:35:08+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1636.71,
+        "price": 1632.15,
         "range_today": 70.77,
         "range_vs_adr": 0.661,
         "spike_flag": false,
-        "updated_at": "2026-12-01T03:29:02+09:00"
+        "updated_at": "2026-12-01T03:35:08+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 549.69,
+        "price": 548.56,
         "range_today": 13.4,
         "range_vs_adr": 0.48,
         "spike_flag": false,
-        "updated_at": "2026-12-01T03:29:02+09:00"
+        "updated_at": "2026-12-01T03:35:08+09:00"
       },
       "events": {
         "in_event_window": false,
