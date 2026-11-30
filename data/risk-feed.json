@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-11-30T13:48:09+09:00",
-    "generated_intraday": "2026-12-01T00:23:04+09:00",
-    "generated_calendar": "2026-12-01T00:23:04+09:00",
+    "generated_intraday": "2026-12-01T00:29:04+09:00",
+    "generated_calendar": "2026-12-01T00:29:04+09:00",
     "session_date": "2026-11-29",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,19 +72,19 @@
   },
   "market": {
     "dxy": {
-      "value": 104.44,
-      "change": 0.43,
-      "change_pct": 0.41
+      "value": 104.41,
+      "change": 0.4,
+      "change_pct": 0.38
     },
     "us10y": {
-      "value": 4.978,
-      "change": 0.042,
-      "change_pct": 0.85
+      "value": 4.98,
+      "change": 0.044,
+      "change_pct": 0.89
     },
     "vix": {
-      "value": 23.12,
-      "change": -0.69,
-      "change_pct": -2.9
+      "value": 23.37,
+      "change": -0.44,
+      "change_pct": -1.85
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 59052.08,
-        "range_today": 1952.01,
-        "range_vs_adr": 0.621,
+        "price": 58707.16,
+        "range_today": 2000.81,
+        "range_vs_adr": 0.636,
         "spike_flag": false,
-        "updated_at": "2026-12-01T00:23:04+09:00"
+        "updated_at": "2026-12-01T00:29:04+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1639.94,
+        "price": 1631.09,
         "range_today": 63.74,
         "range_vs_adr": 0.595,
         "spike_flag": false,
-        "updated_at": "2026-12-01T00:23:04+09:00"
+        "updated_at": "2026-12-01T00:29:04+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 552.33,
+        "price": 549.87,
         "range_today": 12.57,
         "range_vs_adr": 0.45,
         "spike_flag": false,
-        "updated_at": "2026-12-01T00:23:04+09:00"
+        "updated_at": "2026-12-01T00:29:04+09:00"
       },
       "events": {
         "in_event_window": false,
