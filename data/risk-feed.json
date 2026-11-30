@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-11-29T22:48:57+09:00",
-    "generated_intraday": "2026-11-30T10:05:02+09:00",
-    "generated_calendar": "2026-11-30T10:05:02+09:00",
+    "generated_intraday": "2026-11-30T10:23:03+09:00",
+    "generated_calendar": "2026-11-30T10:23:03+09:00",
     "session_date": "2026-11-28",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 104.11,
-      "change": 0.1,
-      "change_pct": 0.1
+      "value": 104.19,
+      "change": 0.18,
+      "change_pct": 0.17
     },
     "us10y": {
       "value": 4.936,
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 60092.91,
-        "range_today": 390.38,
-        "range_vs_adr": 0.126,
+        "price": 60237.34,
+        "range_today": 606.66,
+        "range_vs_adr": 0.196,
         "spike_flag": false,
-        "updated_at": "2026-11-30T10:05:02+09:00"
+        "updated_at": "2026-11-30T10:23:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1659.16,
-        "range_today": 12.55,
-        "range_vs_adr": 0.117,
+        "price": 1662.57,
+        "range_today": 18.26,
+        "range_vs_adr": 0.171,
         "spike_flag": false,
-        "updated_at": "2026-11-30T10:05:02+09:00"
+        "updated_at": "2026-11-30T10:23:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 555.51,
-        "range_today": 3.23,
-        "range_vs_adr": 0.116,
+        "price": 556.77,
+        "range_today": 4.65,
+        "range_vs_adr": 0.168,
         "spike_flag": false,
-        "updated_at": "2026-11-30T10:05:02+09:00"
+        "updated_at": "2026-11-30T10:23:03+09:00"
       },
       "events": {
         "in_event_window": false,
