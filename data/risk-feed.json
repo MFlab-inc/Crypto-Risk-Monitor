@@ -1,9 +1,9 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "generated_daily": "2026-12-04T13:48:09+09:00",
+    "generated_daily": "2026-12-04T14:36:14+09:00",
     "generated_intraday": "2026-12-04T14:35:02+09:00",
-    "generated_calendar": "2026-12-04T14:35:02+09:00",
+    "generated_calendar": "2026-12-04T14:36:14+09:00",
     "session_date": "2026-12-03",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 105.09,
-      "change": 0.05,
-      "change_pct": 0.05
+      "value": 105.08,
+      "change": 0.04,
+      "change_pct": 0.04
     },
     "us10y": {
       "value": 5.076,
