@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-04T14:36:14+09:00",
-    "generated_intraday": "2026-12-04T23:29:04+09:00",
-    "generated_calendar": "2026-12-04T23:29:04+09:00",
+    "generated_intraday": "2026-12-04T23:35:02+09:00",
+    "generated_calendar": "2026-12-04T23:35:02+09:00",
     "session_date": "2026-12-03",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,19 +72,19 @@
   },
   "market": {
     "dxy": {
-      "value": 104.95,
-      "change": -0.09,
-      "change_pct": -0.08
+      "value": 104.98,
+      "change": -0.06,
+      "change_pct": -0.06
     },
     "us10y": {
-      "value": 5.032,
-      "change": -0.044,
-      "change_pct": -0.87
+      "value": 5.034,
+      "change": -0.042,
+      "change_pct": -0.83
     },
     "vix": {
-      "value": 19.59,
-      "change": 1.13,
-      "change_pct": 6.12
+      "value": 19.75,
+      "change": 1.29,
+      "change_pct": 6.99
     }
   },
   "pairs": {
@@ -100,49 +100,15 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 51818.87,
+        "price": 51835.76,
         "range_today": 3537.54,
         "range_vs_adr": 1.051,
         "spike_flag": false,
-        "updated_at": "2026-12-04T23:29:04+09:00"
+        "updated_at": "2026-12-04T23:35:02+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Average Hourly Earnings m/m",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Non-Farm Employment Change",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Unemployment Rate",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
           {
             "time_jst": "2026-12-04T22:30:00+09:00",
@@ -186,10 +152,7 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "regime:extreme",
-          "event:Average Hourly Earnings m/m",
-          "event:Non-Farm Employment Change",
-          "event:Unemployment Rate"
+          "regime:extreme"
         ]
       }
     },
@@ -205,49 +168,15 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1588.06,
+        "price": 1588.15,
         "range_today": 92.73,
         "range_vs_adr": 0.868,
         "spike_flag": false,
-        "updated_at": "2026-12-04T23:29:04+09:00"
+        "updated_at": "2026-12-04T23:35:02+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Average Hourly Earnings m/m",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Non-Farm Employment Change",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Unemployment Rate",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
           {
             "time_jst": "2026-12-04T22:30:00+09:00",
@@ -291,10 +220,7 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol",
-          "event:Average Hourly Earnings m/m",
-          "event:Non-Farm Employment Change",
-          "event:Unemployment Rate"
+          "regime:highvol"
         ]
       }
     },
@@ -310,49 +236,15 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 507.96,
+        "price": 507.83,
         "range_today": 32.61,
         "range_vs_adr": 1.138,
         "spike_flag": false,
-        "updated_at": "2026-12-04T23:29:04+09:00"
+        "updated_at": "2026-12-04T23:35:02+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Average Hourly Earnings m/m",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Non-Farm Employment Change",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Unemployment Rate",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
           {
             "time_jst": "2026-12-04T22:30:00+09:00",
@@ -396,10 +288,7 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol",
-          "event:Average Hourly Earnings m/m",
-          "event:Non-Farm Employment Change",
-          "event:Unemployment Rate"
+          "regime:highvol"
         ]
       }
     }
