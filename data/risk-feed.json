@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "generated_daily": "2026-12-03T13:48:08+09:00",
+    "generated_daily": "2026-12-04T13:48:09+09:00",
     "generated_intraday": "2026-12-04T13:35:03+09:00",
-    "generated_calendar": "2026-12-04T13:35:03+09:00",
-    "session_date": "2026-12-02",
+    "generated_calendar": "2026-12-04T13:48:09+09:00",
+    "session_date": "2026-12-03",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
       "_note": "すべて仮置き(2026-08-02時点)。運用実測(data/archive/の日次スナップショット蓄積)で確定する2段階方式はEA-Risk-Monitorと同じ。暗号資産は24/7取引のため暦日ベース: パーセンタイル365暦日・年率化sqrt(365)。",
@@ -90,19 +90,124 @@
   "pairs": {
     "BTCUSD": {
       "data_ok": true,
-      "session_date": "2026-12-02",
-      "close": 58934.83,
-      "atr14": 2760.35,
-      "atr_pct": 4.684,
-      "adr20": 3122.46,
-      "rv20": 44.18,
-      "atr_pct_percentile_250": 87.1,
+      "session_date": "2026-12-03",
+      "close": 52853.16,
+      "atr14": 3190.67,
+      "atr_pct": 6.037,
+      "adr20": 3364.4,
+      "rv20": 59.72,
+      "atr_pct_percentile_250": 97.5,
       "percentile_window": 365,
-      "regime": "highvol",
+      "regime": "extreme",
       "intraday": {
         "price": 51959.28,
         "range_today": 1987.54,
         "range_vs_adr": 0.637,
+        "spike_flag": false,
+        "updated_at": "2026-12-04T13:35:03+09:00"
+      },
+      "events": {
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-04T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Average Hourly Earnings m/m",
+            "types": [
+              "us_jobs"
+            ],
+            "window_start_jst": "2026-12-04T10:30:00+09:00",
+            "window_end_jst": "2026-12-04T23:30:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-04T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Non-Farm Employment Change",
+            "types": [
+              "us_jobs"
+            ],
+            "window_start_jst": "2026-12-04T10:30:00+09:00",
+            "window_end_jst": "2026-12-04T23:30:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-04T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Unemployment Rate",
+            "types": [
+              "us_jobs"
+            ],
+            "window_start_jst": "2026-12-04T10:30:00+09:00",
+            "window_end_jst": "2026-12-04T23:30:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-12-04T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Average Hourly Earnings m/m",
+            "types": [
+              "us_jobs"
+            ],
+            "window_start_jst": "2026-12-04T10:30:00+09:00",
+            "window_end_jst": "2026-12-04T23:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-04T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Non-Farm Employment Change",
+            "types": [
+              "us_jobs"
+            ],
+            "window_start_jst": "2026-12-04T10:30:00+09:00",
+            "window_end_jst": "2026-12-04T23:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-04T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Unemployment Rate",
+            "types": [
+              "us_jobs"
+            ],
+            "window_start_jst": "2026-12-04T10:30:00+09:00",
+            "window_end_jst": "2026-12-04T23:30:00+09:00",
+            "gating": true
+          }
+        ]
+      },
+      "flags": {
+        "no_new_grid": true,
+        "halt_all_new": true,
+        "reasons": [
+          "regime:extreme",
+          "event:Average Hourly Earnings m/m",
+          "event:Non-Farm Employment Change",
+          "event:Unemployment Rate"
+        ]
+      }
+    },
+    "ETHUSD": {
+      "data_ok": true,
+      "session_date": "2026-12-03",
+      "close": 1614.46,
+      "atr14": 101.02,
+      "atr_pct": 6.257,
+      "adr20": 106.85,
+      "rv20": 58.52,
+      "atr_pct_percentile_250": 87.1,
+      "percentile_window": 365,
+      "regime": "highvol",
+      "intraday": {
+        "price": 1585,
+        "range_today": 47.37,
+        "range_vs_adr": 0.457,
         "spike_flag": false,
         "updated_at": "2026-12-04T13:35:03+09:00"
       },
@@ -193,121 +298,17 @@
         ]
       }
     },
-    "ETHUSD": {
-      "data_ok": true,
-      "session_date": "2026-12-02",
-      "close": 1647.16,
-      "atr14": 94.1,
-      "atr_pct": 5.713,
-      "adr20": 103.56,
-      "rv20": 60.43,
-      "atr_pct_percentile_250": 79.7,
-      "percentile_window": 365,
-      "regime": "caution",
-      "intraday": {
-        "price": 1585,
-        "range_today": 47.37,
-        "range_vs_adr": 0.457,
-        "spike_flag": false,
-        "updated_at": "2026-12-04T13:35:03+09:00"
-      },
-      "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Average Hourly Earnings m/m",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Non-Farm Employment Change",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Unemployment Rate",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Average Hourly Earnings m/m",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Non-Farm Employment Change",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-04T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Unemployment Rate",
-            "types": [
-              "us_jobs"
-            ],
-            "window_start_jst": "2026-12-04T10:30:00+09:00",
-            "window_end_jst": "2026-12-04T23:30:00+09:00",
-            "gating": true
-          }
-        ]
-      },
-      "flags": {
-        "no_new_grid": true,
-        "halt_all_new": false,
-        "reasons": [
-          "event:Average Hourly Earnings m/m",
-          "event:Non-Farm Employment Change",
-          "event:Unemployment Rate"
-        ]
-      }
-    },
     "BNBUSD": {
       "data_ok": true,
-      "session_date": "2026-12-02",
-      "close": 559,
-      "atr14": 24.11,
-      "atr_pct": 4.313,
-      "adr20": 27.25,
-      "rv20": 53.24,
-      "atr_pct_percentile_250": 77.5,
+      "session_date": "2026-12-03",
+      "close": 519.16,
+      "atr14": 26.98,
+      "atr_pct": 5.197,
+      "adr20": 28.65,
+      "rv20": 58.69,
+      "atr_pct_percentile_250": 93.4,
       "percentile_window": 365,
-      "regime": "caution",
+      "regime": "highvol",
       "intraday": {
         "price": 508.82,
         "range_today": 18.87,
@@ -395,6 +396,7 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
+          "regime:highvol",
           "event:Average Hourly Earnings m/m",
           "event:Non-Farm Employment Change",
           "event:Unemployment Rate"
