@@ -1,11 +1,11 @@
 {
   "session_date": "2026-12-04",
-  "generated_at": "2026-12-05T13:48:08+09:00",
+  "generated_at": "2026-12-05T22:49:29+09:00",
   "market": {
     "dxy": {
-      "value": 104.94,
-      "change": -0.1,
-      "change_pct": -0.09
+      "value": 104.9,
+      "change": -0.14,
+      "change_pct": -0.13
     },
     "us10y": {
       "value": 5.022,
