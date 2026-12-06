@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-05T22:49:29+09:00",
-    "generated_intraday": "2026-12-06T11:58:03+09:00",
-    "generated_calendar": "2026-12-06T11:58:03+09:00",
+    "generated_intraday": "2026-12-06T12:00:02+09:00",
+    "generated_calendar": "2026-12-06T12:00:02+09:00",
     "session_date": "2026-12-04",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 43733.08,
+        "price": 43743.3,
         "range_today": 953.52,
         "range_vs_adr": 0.258,
         "spike_flag": false,
-        "updated_at": "2026-12-06T11:58:03+09:00"
+        "updated_at": "2026-12-06T12:00:02+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 1369.9,
+        "price": 1370.95,
         "range_today": 47.26,
         "range_vs_adr": 0.419,
         "spike_flag": false,
-        "updated_at": "2026-12-06T11:58:03+09:00"
+        "updated_at": "2026-12-06T12:00:02+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 435.33,
+        "price": 435.52,
         "range_today": 12.83,
         "range_vs_adr": 0.402,
         "spike_flag": false,
-        "updated_at": "2026-12-06T11:58:03+09:00"
+        "updated_at": "2026-12-06T12:00:02+09:00"
       },
       "events": {
         "in_event_window": false,
