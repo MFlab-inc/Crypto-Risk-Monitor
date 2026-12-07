@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-07T13:48:10+09:00",
-    "generated_intraday": "2026-12-07T21:11:48+09:00",
-    "generated_calendar": "2026-12-07T21:11:48+09:00",
+    "generated_intraday": "2026-12-07T21:23:02+09:00",
+    "generated_calendar": "2026-12-07T21:23:02+09:00",
     "session_date": "2026-12-06",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,8 +72,8 @@
   },
   "market": {
     "dxy": {
-      "value": 104.61,
-      "change": -0.29,
+      "value": 104.62,
+      "change": -0.28,
       "change_pct": -0.27
     },
     "us10y": {
@@ -82,9 +82,9 @@
       "change_pct": -1.06
     },
     "vix": {
-      "value": 21.93,
-      "change": 0.26,
-      "change_pct": 1.2
+      "value": 22.14,
+      "change": 0.47,
+      "change_pct": 2.17
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 47374.71,
+        "price": 47364,
         "range_today": 2899.39,
         "range_vs_adr": 0.75,
         "spike_flag": false,
-        "updated_at": "2026-12-07T21:11:48+09:00"
+        "updated_at": "2026-12-07T21:23:02+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 1474.19,
+        "price": 1472.93,
         "range_today": 101.52,
         "range_vs_adr": 0.858,
         "spike_flag": false,
-        "updated_at": "2026-12-07T21:11:48+09:00"
+        "updated_at": "2026-12-07T21:23:02+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 455.53,
+        "price": 455,
         "range_today": 14.32,
         "range_vs_adr": 0.425,
         "spike_flag": false,
-        "updated_at": "2026-12-07T21:11:48+09:00"
+        "updated_at": "2026-12-07T21:23:02+09:00"
       },
       "events": {
         "in_event_window": false,
