@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-09T00:59:20+09:00",
-    "generated_intraday": "2026-12-09T06:00:02+09:00",
-    "generated_calendar": "2026-12-09T06:00:02+09:00",
+    "generated_intraday": "2026-12-09T06:03:02+09:00",
+    "generated_calendar": "2026-12-09T06:03:02+09:00",
     "session_date": "2026-12-07",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,7 +74,7 @@
     "dxy": {
       "value": 104.71,
       "change": 0.07,
-      "change_pct": 0.06
+      "change_pct": 0.07
     },
     "us10y": {
       "value": 5.004,
@@ -82,9 +82,9 @@
       "change_pct": 0
     },
     "vix": {
-      "value": 21.57,
-      "change": -1.69,
-      "change_pct": -7.27
+      "value": 21.59,
+      "change": -1.67,
+      "change_pct": -7.18
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 47470.6,
+        "price": 47456.31,
         "range_today": 1976.95,
         "range_vs_adr": 0.506,
         "spike_flag": false,
-        "updated_at": "2026-12-09T06:00:02+09:00"
+        "updated_at": "2026-12-09T06:03:02+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -277,11 +277,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 1433.5,
+        "price": 1432.1,
         "range_today": 60.2,
         "range_vs_adr": 0.507,
         "spike_flag": false,
-        "updated_at": "2026-12-09T06:00:02+09:00"
+        "updated_at": "2026-12-09T06:03:02+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -454,11 +454,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 446.57,
+        "price": 446.46,
         "range_today": 18.13,
         "range_vs_adr": 0.533,
         "spike_flag": false,
-        "updated_at": "2026-12-09T06:00:02+09:00"
+        "updated_at": "2026-12-09T06:03:02+09:00"
       },
       "events": {
         "in_event_window": true,
