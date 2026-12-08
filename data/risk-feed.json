@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "generated_daily": "2026-12-08T01:23:31+09:00",
+    "generated_daily": "2026-12-08T13:48:08+09:00",
     "generated_intraday": "2026-12-08T13:35:02+09:00",
-    "generated_calendar": "2026-12-08T13:35:02+09:00",
-    "session_date": "2026-12-06",
+    "generated_calendar": "2026-12-08T13:48:08+09:00",
+    "session_date": "2026-12-07",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
       "_note": "すべて仮置き(2026-08-02時点)。運用実測(data/archive/の日次スナップショット蓄積)で確定する2段階方式はEA-Risk-Monitorと同じ。暗号資産は24/7取引のため暦日ベース: パーセンタイル365暦日・年率化sqrt(365)。",
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 104.71,
-      "change": 0.07,
-      "change_pct": 0.06
+      "value": 104.73,
+      "change": 0.09,
+      "change_pct": 0.09
     },
     "us10y": {
       "value": 5.004,
@@ -90,13 +90,13 @@
   "pairs": {
     "BTCUSD": {
       "data_ok": true,
-      "session_date": "2026-12-06",
-      "close": 46428.74,
-      "atr14": 3922.47,
-      "atr_pct": 8.448,
-      "adr20": 3868.1,
-      "rv20": 90.83,
-      "atr_pct_percentile_250": 99.7,
+      "session_date": "2026-12-07",
+      "close": 47428.06,
+      "atr14": 3849.39,
+      "atr_pct": 8.116,
+      "adr20": 3907.52,
+      "rv20": 92,
+      "atr_pct_percentile_250": 99.2,
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
@@ -170,13 +170,13 @@
     },
     "ETHUSD": {
       "data_ok": true,
-      "session_date": "2026-12-06",
-      "close": 1431.96,
-      "atr14": 123.24,
-      "atr_pct": 8.606,
-      "adr20": 118.36,
-      "rv20": 81.23,
-      "atr_pct_percentile_250": 97.8,
+      "session_date": "2026-12-07",
+      "close": 1442.96,
+      "atr14": 121.68,
+      "atr_pct": 8.433,
+      "adr20": 118.83,
+      "rv20": 81.44,
+      "atr_pct_percentile_250": 97.3,
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
@@ -250,13 +250,13 @@
     },
     "BNBUSD": {
       "data_ok": true,
-      "session_date": "2026-12-06",
-      "close": 458.57,
-      "atr14": 35.32,
-      "atr_pct": 7.702,
-      "adr20": 33.72,
-      "rv20": 98.45,
-      "atr_pct_percentile_250": 99.5,
+      "session_date": "2026-12-07",
+      "close": 450.27,
+      "atr14": 34.55,
+      "atr_pct": 7.672,
+      "adr20": 34.01,
+      "rv20": 97.91,
+      "atr_pct_percentile_250": 99.2,
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
