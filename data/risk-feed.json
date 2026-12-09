@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-09T00:59:20+09:00",
-    "generated_intraday": "2026-12-09T11:29:03+09:00",
-    "generated_calendar": "2026-12-09T11:29:03+09:00",
+    "generated_intraday": "2026-12-09T11:35:01+09:00",
+    "generated_calendar": "2026-12-09T11:35:01+09:00",
     "session_date": "2026-12-07",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 104.72,
-      "change": -0.02,
-      "change_pct": -0.02
+      "value": 104.73,
+      "change": -0.01,
+      "change_pct": -0.01
     },
     "us10y": {
       "value": 5.004,
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 47376.93,
-        "range_today": 528.97,
-        "range_vs_adr": 0.135,
+        "price": 47171.88,
+        "range_today": 749.56,
+        "range_vs_adr": 0.192,
         "spike_flag": false,
-        "updated_at": "2026-12-09T11:29:03+09:00"
+        "updated_at": "2026-12-09T11:35:01+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -277,11 +277,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 1426.33,
-        "range_today": 15.61,
-        "range_vs_adr": 0.131,
+        "price": 1419.64,
+        "range_today": 21.53,
+        "range_vs_adr": 0.181,
         "spike_flag": false,
-        "updated_at": "2026-12-09T11:29:03+09:00"
+        "updated_at": "2026-12-09T11:35:01+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -454,11 +454,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 445.08,
-        "range_today": 4.26,
-        "range_vs_adr": 0.125,
+        "price": 443.36,
+        "range_today": 6,
+        "range_vs_adr": 0.176,
         "spike_flag": false,
-        "updated_at": "2026-12-09T11:29:03+09:00"
+        "updated_at": "2026-12-09T11:35:01+09:00"
       },
       "events": {
         "in_event_window": true,
