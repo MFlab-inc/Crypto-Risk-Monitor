@@ -1,9 +1,9 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "generated_daily": "2026-12-09T13:48:16+09:00",
+    "generated_daily": "2026-12-10T03:29:50+09:00",
     "generated_intraday": "2026-12-10T03:29:02+09:00",
-    "generated_calendar": "2026-12-10T03:29:02+09:00",
+    "generated_calendar": "2026-12-10T03:29:50+09:00",
     "session_date": "2026-12-08",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,14 +77,14 @@
       "change_pct": 0.01
     },
     "us10y": {
-      "value": 4.969,
-      "change": -0.035,
-      "change_pct": -0.7
+      "value": 4.971,
+      "change": -0.033,
+      "change_pct": -0.66
     },
     "vix": {
-      "value": 21.52,
-      "change": -0.31,
-      "change_pct": -1.42
+      "value": 21.55,
+      "change": -0.28,
+      "change_pct": -1.28
     }
   },
   "pairs": {
