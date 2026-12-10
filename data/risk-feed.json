@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-10T03:29:50+09:00",
-    "generated_intraday": "2026-12-10T09:53:03+09:00",
-    "generated_calendar": "2026-12-10T09:53:03+09:00",
+    "generated_intraday": "2026-12-10T09:58:05+09:00",
+    "generated_calendar": "2026-12-10T09:58:05+09:00",
     "session_date": "2026-12-08",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 104.58,
-      "change": -0.16,
-      "change_pct": -0.15
+      "value": 104.69,
+      "change": -0.05,
+      "change_pct": -0.05
     },
     "us10y": {
       "value": 4.937,
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 49848.76,
-        "range_today": 613.78,
-        "range_vs_adr": 0.159,
+        "price": 49815.19,
+        "range_today": 663.68,
+        "range_vs_adr": 0.172,
         "spike_flag": false,
-        "updated_at": "2026-12-10T09:53:03+09:00"
+        "updated_at": "2026-12-10T09:58:05+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -192,11 +192,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 1497.33,
-        "range_today": 13.56,
-        "range_vs_adr": 0.116,
+        "price": 1498.5,
+        "range_today": 14.18,
+        "range_vs_adr": 0.121,
         "spike_flag": false,
-        "updated_at": "2026-12-10T09:53:03+09:00"
+        "updated_at": "2026-12-10T09:58:05+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -284,11 +284,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 452.41,
+        "price": 452.13,
         "range_today": 6.46,
         "range_vs_adr": 0.191,
         "spike_flag": false,
-        "updated_at": "2026-12-10T09:53:03+09:00"
+        "updated_at": "2026-12-10T09:58:05+09:00"
       },
       "events": {
         "in_event_window": false,
