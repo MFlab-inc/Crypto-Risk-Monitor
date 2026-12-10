@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-10T13:48:09+09:00",
-    "generated_intraday": "2026-12-11T03:58:05+09:00",
-    "generated_calendar": "2026-12-11T03:58:05+09:00",
+    "generated_intraday": "2026-12-11T04:00:03+09:00",
+    "generated_calendar": "2026-12-11T04:00:03+09:00",
     "session_date": "2026-12-09",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,19 +72,19 @@
   },
   "market": {
     "dxy": {
-      "value": 105.5,
-      "change": 0.85,
-      "change_pct": 0.81
+      "value": 105.51,
+      "change": 0.86,
+      "change_pct": 0.82
     },
     "us10y": {
-      "value": 4.917,
-      "change": -0.02,
-      "change_pct": -0.41
+      "value": 4.921,
+      "change": -0.016,
+      "change_pct": -0.32
     },
     "vix": {
-      "value": 26.33,
-      "change": 5.6,
-      "change_pct": 27.01
+      "value": 26.23,
+      "change": 5.5,
+      "change_pct": 26.53
     }
   },
   "pairs": {
@@ -100,15 +100,27 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 47370.6,
+        "price": 47375.11,
         "range_today": 3252.55,
         "range_vs_adr": 0.825,
         "spike_flag": false,
-        "updated_at": "2026-12-11T03:58:05+09:00"
+        "updated_at": "2026-12-11T04:00:03+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-12T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "Medium",
+            "title": "FOMC Member Waller Speaks",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-11T04:00:00+09:00",
+            "window_end_jst": "2026-12-12T06:00:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-12T04:00:00+09:00",
@@ -128,7 +140,8 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "regime:extreme"
+          "regime:extreme",
+          "event:FOMC Member Waller Speaks"
         ]
       }
     },
@@ -144,15 +157,27 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 1461.62,
+        "price": 1462.1,
         "range_today": 64.27,
         "range_vs_adr": 0.535,
         "spike_flag": false,
-        "updated_at": "2026-12-11T03:58:05+09:00"
+        "updated_at": "2026-12-11T04:00:03+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-12T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "Medium",
+            "title": "FOMC Member Waller Speaks",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-11T04:00:00+09:00",
+            "window_end_jst": "2026-12-12T06:00:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-12T04:00:00+09:00",
@@ -172,7 +197,8 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "regime:extreme"
+          "regime:extreme",
+          "event:FOMC Member Waller Speaks"
         ]
       }
     },
@@ -188,15 +214,27 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 442.92,
+        "price": 442.94,
         "range_today": 16.69,
         "range_vs_adr": 0.488,
         "spike_flag": false,
-        "updated_at": "2026-12-11T03:58:05+09:00"
+        "updated_at": "2026-12-11T04:00:03+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-12T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "Medium",
+            "title": "FOMC Member Waller Speaks",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-11T04:00:00+09:00",
+            "window_end_jst": "2026-12-12T06:00:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-12T04:00:00+09:00",
@@ -216,7 +254,8 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "regime:extreme"
+          "regime:extreme",
+          "event:FOMC Member Waller Speaks"
         ]
       }
     }
