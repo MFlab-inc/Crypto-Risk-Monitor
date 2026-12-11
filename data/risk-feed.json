@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-11T13:48:09+09:00",
-    "generated_intraday": "2026-12-12T05:53:04+09:00",
-    "generated_calendar": "2026-12-12T05:53:04+09:00",
+    "generated_intraday": "2026-12-12T05:58:04+09:00",
+    "generated_calendar": "2026-12-12T05:58:04+09:00",
     "session_date": "2026-12-10",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,7 +74,7 @@
     "dxy": {
       "value": 105.49,
       "change": -0.18,
-      "change_pct": -0.17
+      "change_pct": -0.18
     },
     "us10y": {
       "value": 4.883,
@@ -82,9 +82,9 @@
       "change_pct": -0.93
     },
     "vix": {
-      "value": 23.71,
-      "change": -2.52,
-      "change_pct": -9.61
+      "value": 23.43,
+      "change": -2.8,
+      "change_pct": -10.67
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 46567.37,
+        "price": 46530.99,
         "range_today": 1791.93,
         "range_vs_adr": 0.461,
         "spike_flag": false,
-        "updated_at": "2026-12-12T05:53:04+09:00"
+        "updated_at": "2026-12-12T05:58:04+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -157,11 +157,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 1439.13,
+        "price": 1437.26,
         "range_today": 55.67,
         "range_vs_adr": 0.487,
         "spike_flag": false,
-        "updated_at": "2026-12-12T05:53:04+09:00"
+        "updated_at": "2026-12-12T05:58:04+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -214,11 +214,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 443.13,
+        "price": 443.19,
         "range_today": 12.89,
         "range_vs_adr": 0.395,
         "spike_flag": false,
-        "updated_at": "2026-12-12T05:53:04+09:00"
+        "updated_at": "2026-12-12T05:58:04+09:00"
       },
       "events": {
         "in_event_window": true,
