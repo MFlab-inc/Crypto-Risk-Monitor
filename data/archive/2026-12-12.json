@@ -1,0 +1,56 @@
+{
+  "session_date": "2026-12-12",
+  "generated_at": "2026-12-13T13:48:09+09:00",
+  "market": {
+    "dxy": {
+      "value": 105.51,
+      "change": -0.16,
+      "change_pct": -0.15
+    },
+    "us10y": {
+      "value": 4.883,
+      "change": -0.046,
+      "change_pct": -0.93
+    },
+    "vix": {
+      "value": 23.25,
+      "change": -2.98,
+      "change_pct": -11.36
+    }
+  },
+  "pairs": {
+    "BTCUSD": {
+      "data_ok": true,
+      "session_date": "2026-12-12",
+      "close": 47625.38,
+      "atr14": 3452.11,
+      "atr_pct": 7.248,
+      "adr20": 3602.84,
+      "rv20": 98.83,
+      "atr_pct_percentile_250": 97.8,
+      "regime": "extreme"
+    },
+    "ETHUSD": {
+      "data_ok": true,
+      "session_date": "2026-12-12",
+      "close": 1458.35,
+      "atr14": 105.54,
+      "atr_pct": 7.237,
+      "adr20": 105.42,
+      "rv20": 77.98,
+      "atr_pct_percentile_250": 93.2,
+      "regime": "highvol"
+    },
+    "BNBUSD": {
+      "data_ok": true,
+      "session_date": "2026-12-12",
+      "close": 449.78,
+      "atr14": 29.05,
+      "atr_pct": 6.458,
+      "adr20": 30.11,
+      "rv20": 95.73,
+      "atr_pct_percentile_250": 95.3,
+      "regime": "extreme"
+    }
+  }
+}
