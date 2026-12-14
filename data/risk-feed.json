@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "generated_daily": "2026-12-14T04:33:10+09:00",
+    "generated_daily": "2026-12-14T13:48:07+09:00",
     "generated_intraday": "2026-12-14T13:35:02+09:00",
-    "generated_calendar": "2026-12-14T13:35:02+09:00",
-    "session_date": "2026-12-12",
+    "generated_calendar": "2026-12-14T13:48:07+09:00",
+    "session_date": "2026-12-13",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
       "_note": "すべて仮置き(2026-08-02時点)。運用実測(data/archive/の日次スナップショット蓄積)で確定する2段階方式はEA-Risk-Monitorと同じ。暗号資産は24/7取引のため暦日ベース: パーセンタイル365暦日・年率化sqrt(365)。",
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 105.47,
-      "change": -0.04,
-      "change_pct": -0.04
+      "value": 105.46,
+      "change": -0.05,
+      "change_pct": -0.05
     },
     "us10y": {
       "value": 4.883,
@@ -90,13 +90,13 @@
   "pairs": {
     "BTCUSD": {
       "data_ok": true,
-      "session_date": "2026-12-12",
-      "close": 47625.38,
-      "atr14": 3452.11,
-      "atr_pct": 7.248,
-      "adr20": 3602.84,
-      "rv20": 98.83,
-      "atr_pct_percentile_250": 97.8,
+      "session_date": "2026-12-13",
+      "close": 47601.21,
+      "atr14": 3298.72,
+      "atr_pct": 6.93,
+      "adr20": 3457.22,
+      "rv20": 98.81,
+      "atr_pct_percentile_250": 97.5,
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
@@ -142,13 +142,13 @@
     },
     "ETHUSD": {
       "data_ok": true,
-      "session_date": "2026-12-12",
-      "close": 1458.35,
-      "atr14": 105.54,
-      "atr_pct": 7.237,
-      "adr20": 105.42,
-      "rv20": 77.98,
-      "atr_pct_percentile_250": 93.2,
+      "session_date": "2026-12-13",
+      "close": 1469.86,
+      "atr14": 100.84,
+      "atr_pct": 6.861,
+      "adr20": 99.98,
+      "rv20": 78.28,
+      "atr_pct_percentile_250": 91.2,
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
@@ -194,15 +194,15 @@
     },
     "BNBUSD": {
       "data_ok": true,
-      "session_date": "2026-12-12",
-      "close": 449.78,
-      "atr14": 29.05,
-      "atr_pct": 6.458,
-      "adr20": 30.11,
-      "rv20": 95.73,
-      "atr_pct_percentile_250": 95.3,
+      "session_date": "2026-12-13",
+      "close": 449.19,
+      "atr14": 27.87,
+      "atr_pct": 6.204,
+      "adr20": 28.91,
+      "rv20": 95.79,
+      "atr_pct_percentile_250": 94.8,
       "percentile_window": 365,
-      "regime": "extreme",
+      "regime": "highvol",
       "intraday": {
         "price": 444.67,
         "range_today": 8.17,
@@ -238,9 +238,9 @@
       },
       "flags": {
         "no_new_grid": true,
-        "halt_all_new": true,
+        "halt_all_new": false,
         "reasons": [
-          "regime:extreme"
+          "regime:highvol"
         ]
       }
     }
