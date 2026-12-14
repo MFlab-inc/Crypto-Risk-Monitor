@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-15T06:42:44+09:00",
-    "generated_intraday": "2026-12-15T08:05:08+09:00",
+    "generated_intraday": "2026-12-15T08:23:07+09:00",
     "generated_calendar": "2026-12-15T08:05:08+09:00",
     "session_date": "2026-12-13",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
@@ -68,13 +68,15 @@
       "feed_staleness_warn_minutes": 120
     },
     "note": "暗号資産3銘柄の市場データと市場判定のみを配信する。口座・運用情報は含まない。事実データであり売買助言ではない。日足はUTC暦日区切り。intraday値は実行間隔+遅延分の古さを持ち得る。",
-    "errors": []
+    "errors": [
+      "intraday/calendar: Forex Factory 取得失敗: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429 / https://nfs.faireconomy.media/ff_calendar_nextweek.json: HTTP 404(前回ウィンドウ判定を保持)"
+    ]
   },
   "market": {
     "dxy": {
-      "value": 105.91,
-      "change": 0.4,
-      "change_pct": 0.38
+      "value": 105.93,
+      "change": 0.42,
+      "change_pct": 0.4
     },
     "us10y": {
       "value": 4.859,
@@ -100,11 +102,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 45148.19,
+        "price": 45709.61,
         "range_today": 2976.87,
         "range_vs_adr": 0.861,
         "spike_flag": false,
-        "updated_at": "2026-12-15T08:05:08+09:00"
+        "updated_at": "2026-12-15T08:23:07+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -172,11 +174,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1369.95,
+        "price": 1386.15,
         "range_today": 123.67,
         "range_vs_adr": 1.237,
         "spike_flag": false,
-        "updated_at": "2026-12-15T08:05:08+09:00"
+        "updated_at": "2026-12-15T08:23:07+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -244,11 +246,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 431.23,
+        "price": 435.75,
         "range_today": 22.75,
         "range_vs_adr": 0.787,
         "spike_flag": false,
-        "updated_at": "2026-12-15T08:05:08+09:00"
+        "updated_at": "2026-12-15T08:23:07+09:00"
       },
       "events": {
         "in_event_window": false,
