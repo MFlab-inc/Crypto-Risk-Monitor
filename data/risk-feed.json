@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-15T13:48:08+09:00",
-    "generated_intraday": "2026-12-16T00:29:04+09:00",
-    "generated_calendar": "2026-12-16T00:29:04+09:00",
+    "generated_intraday": "2026-12-16T00:35:02+09:00",
+    "generated_calendar": "2026-12-16T00:35:02+09:00",
     "session_date": "2026-12-14",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,19 +72,19 @@
   },
   "market": {
     "dxy": {
-      "value": 105.93,
-      "change": 0.01,
-      "change_pct": 0.01
+      "value": 105.94,
+      "change": 0.02,
+      "change_pct": 0.02
     },
     "us10y": {
-      "value": 4.851,
-      "change": -0.008,
-      "change_pct": -0.16
+      "value": 4.855,
+      "change": -0.004,
+      "change_pct": -0.08
     },
     "vix": {
-      "value": 25.41,
-      "change": 0.8,
-      "change_pct": 3.25
+      "value": 25.22,
+      "change": 0.61,
+      "change_pct": 2.48
     }
   },
   "pairs": {
@@ -100,36 +100,16 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 44912.19,
+        "price": 44844.9,
         "range_today": 2510.45,
         "range_vs_adr": 0.72,
         "spike_flag": false,
-        "updated_at": "2026-12-16T00:29:04+09:00"
+        "updated_at": "2026-12-16T00:35:02+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-15T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core PPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-15T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "PPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-16T22:30:00+09:00",
             "currency": "USD",
@@ -172,36 +152,16 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1382.55,
+        "price": 1378.02,
         "range_today": 61.03,
         "range_vs_adr": 0.591,
         "spike_flag": false,
-        "updated_at": "2026-12-16T00:29:04+09:00"
+        "updated_at": "2026-12-16T00:35:02+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-15T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core PPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-15T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "PPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-16T22:30:00+09:00",
             "currency": "USD",
@@ -244,36 +204,16 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 430.93,
+        "price": 430.3,
         "range_today": 20.38,
         "range_vs_adr": 0.7,
         "spike_flag": false,
-        "updated_at": "2026-12-16T00:29:04+09:00"
+        "updated_at": "2026-12-16T00:35:02+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-15T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core PPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-15T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "PPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-16T22:30:00+09:00",
             "currency": "USD",
