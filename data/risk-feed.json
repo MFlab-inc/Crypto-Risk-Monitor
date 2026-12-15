@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-15T06:42:44+09:00",
-    "generated_intraday": "2026-12-15T13:05:06+09:00",
-    "generated_calendar": "2026-12-15T13:05:06+09:00",
+    "generated_intraday": "2026-12-15T13:23:07+09:00",
+    "generated_calendar": "2026-12-15T13:23:07+09:00",
     "session_date": "2026-12-13",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,7 +74,7 @@
     "dxy": {
       "value": 105.96,
       "change": 0.04,
-      "change_pct": 0.04
+      "change_pct": 0.03
     },
     "us10y": {
       "value": 4.859,
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 45104.53,
-        "range_today": 931.19,
-        "range_vs_adr": 0.269,
+        "price": 44892.09,
+        "range_today": 1327.88,
+        "range_vs_adr": 0.384,
         "spike_flag": false,
-        "updated_at": "2026-12-15T13:05:06+09:00"
+        "updated_at": "2026-12-15T13:23:07+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -172,11 +172,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1380.07,
-        "range_today": 17.11,
-        "range_vs_adr": 0.171,
+        "price": 1378.52,
+        "range_today": 25.06,
+        "range_vs_adr": 0.251,
         "spike_flag": false,
-        "updated_at": "2026-12-15T13:05:06+09:00"
+        "updated_at": "2026-12-15T13:23:07+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -244,11 +244,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 433.36,
-        "range_today": 4.28,
-        "range_vs_adr": 0.148,
+        "price": 429.73,
+        "range_today": 7.79,
+        "range_vs_adr": 0.269,
         "spike_flag": false,
-        "updated_at": "2026-12-15T13:05:06+09:00"
+        "updated_at": "2026-12-15T13:23:07+09:00"
       },
       "events": {
         "in_event_window": false,
