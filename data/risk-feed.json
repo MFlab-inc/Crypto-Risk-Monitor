@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-15T13:48:08+09:00",
-    "generated_intraday": "2026-12-15T23:35:06+09:00",
-    "generated_calendar": "2026-12-15T23:35:06+09:00",
+    "generated_intraday": "2026-12-15T23:53:03+09:00",
+    "generated_calendar": "2026-12-15T23:53:03+09:00",
     "session_date": "2026-12-14",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 105.97,
-      "change": 0.06,
-      "change_pct": 0.05
+      "value": 105.93,
+      "change": 0.01,
+      "change_pct": 0
     },
     "us10y": {
       "value": 4.871,
@@ -82,9 +82,9 @@
       "change_pct": 0.25
     },
     "vix": {
-      "value": 23.41,
-      "change": -1.2,
-      "change_pct": -4.88
+      "value": 23.68,
+      "change": -0.93,
+      "change_pct": -3.78
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 44976.92,
+        "price": 45379.01,
         "range_today": 2510.45,
         "range_vs_adr": 0.72,
         "spike_flag": false,
-        "updated_at": "2026-12-15T23:35:06+09:00"
+        "updated_at": "2026-12-15T23:53:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -172,11 +172,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1384.93,
+        "price": 1398.24,
         "range_today": 61.03,
         "range_vs_adr": 0.591,
         "spike_flag": false,
-        "updated_at": "2026-12-15T23:35:06+09:00"
+        "updated_at": "2026-12-15T23:53:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -244,11 +244,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 430.92,
+        "price": 433.98,
         "range_today": 20.38,
         "range_vs_adr": 0.7,
         "spike_flag": false,
-        "updated_at": "2026-12-15T23:35:06+09:00"
+        "updated_at": "2026-12-15T23:53:03+09:00"
       },
       "events": {
         "in_event_window": false,
