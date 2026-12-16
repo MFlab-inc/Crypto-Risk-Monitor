@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "generated_daily": "2026-12-15T13:48:08+09:00",
+    "generated_daily": "2026-12-16T09:47:00+09:00",
     "generated_intraday": "2026-12-16T09:35:05+09:00",
-    "generated_calendar": "2026-12-16T09:35:05+09:00",
-    "session_date": "2026-12-14",
+    "generated_calendar": "2026-12-16T09:47:00+09:00",
+    "session_date": "2026-12-15",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
       "_note": "すべて仮置き(2026-08-02時点)。運用実測(data/archive/の日次スナップショット蓄積)で確定する2段階方式はEA-Risk-Monitorと同じ。暗号資産は24/7取引のため暦日ベース: パーセンタイル365暦日・年率化sqrt(365)。",
@@ -90,13 +90,13 @@
   "pairs": {
     "BTCUSD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 45740.22,
-      "atr14": 3275.73,
-      "atr_pct": 7.162,
-      "adr20": 3484.96,
-      "rv20": 99.4,
-      "atr_pct_percentile_250": 97.5,
+      "session_date": "2026-12-15",
+      "close": 44306.35,
+      "atr14": 3221.07,
+      "atr_pct": 7.27,
+      "adr20": 3447.11,
+      "rv20": 99.09,
+      "atr_pct_percentile_250": 97.8,
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
@@ -142,13 +142,13 @@
     },
     "ETHUSD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 1384.6,
-      "atr14": 102.47,
-      "atr_pct": 7.401,
-      "adr20": 103.28,
-      "rv20": 81.32,
-      "atr_pct_percentile_250": 93.4,
+      "session_date": "2026-12-15",
+      "close": 1381.24,
+      "atr14": 100.28,
+      "atr_pct": 7.26,
+      "adr20": 102.38,
+      "rv20": 81.03,
+      "atr_pct_percentile_250": 92.9,
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
@@ -194,15 +194,15 @@
     },
     "BNBUSD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 435.18,
-      "atr14": 27.5,
-      "atr_pct": 6.32,
-      "adr20": 29.1,
-      "rv20": 96.2,
-      "atr_pct_percentile_250": 95.1,
+      "session_date": "2026-12-15",
+      "close": 430.75,
+      "atr14": 27.14,
+      "atr_pct": 6.3,
+      "adr20": 28.76,
+      "rv20": 95.72,
+      "atr_pct_percentile_250": 94.8,
       "percentile_window": 365,
-      "regime": "extreme",
+      "regime": "highvol",
       "intraday": {
         "price": 432.49,
         "range_today": 4.1,
@@ -238,9 +238,9 @@
       },
       "flags": {
         "no_new_grid": true,
-        "halt_all_new": true,
+        "halt_all_new": false,
         "reasons": [
-          "regime:extreme"
+          "regime:highvol"
         ]
       }
     }
