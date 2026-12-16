@@ -1,21 +1,21 @@
 {
   "session_date": "2026-12-15",
-  "generated_at": "2026-12-16T13:48:24+09:00",
+  "generated_at": "2026-12-17T00:40:03+09:00",
   "market": {
     "dxy": {
-      "value": 106.01,
-      "change": 0.09,
-      "change_pct": 0.08
+      "value": 106.41,
+      "change": 0.69,
+      "change_pct": 0.66
     },
     "us10y": {
-      "value": 4.839,
-      "change": -0.02,
-      "change_pct": -0.41
+      "value": 4.873,
+      "change": 0.034,
+      "change_pct": 0.7
     },
     "vix": {
-      "value": 25.4,
-      "change": 0.79,
-      "change_pct": 3.21
+      "value": 24.73,
+      "change": -0.67,
+      "change_pct": -2.64
     }
   },
   "pairs": {
