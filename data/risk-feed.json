@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-17T00:40:03+09:00",
-    "generated_intraday": "2026-12-17T02:58:02+09:00",
-    "generated_calendar": "2026-12-17T02:58:02+09:00",
+    "generated_intraday": "2026-12-17T03:00:07+09:00",
+    "generated_calendar": "2026-12-17T03:00:07+09:00",
     "session_date": "2026-12-15",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,7 +74,7 @@
     "dxy": {
       "value": 106.59,
       "change": 0.87,
-      "change_pct": 0.83
+      "change_pct": 0.82
     },
     "us10y": {
       "value": 4.905,
@@ -82,9 +82,9 @@
       "change_pct": 1.36
     },
     "vix": {
-      "value": 24.05,
-      "change": -1.35,
-      "change_pct": -5.31
+      "value": 23.94,
+      "change": -1.46,
+      "change_pct": -5.75
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 42764.82,
+        "price": 42762.1,
         "range_today": 2692.5,
         "range_vs_adr": 0.781,
         "spike_flag": false,
-        "updated_at": "2026-12-17T02:58:02+09:00"
+        "updated_at": "2026-12-17T03:00:07+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1316.35,
+        "price": 1316.58,
         "range_today": 110.24,
         "range_vs_adr": 1.077,
         "spike_flag": false,
-        "updated_at": "2026-12-17T02:58:02+09:00"
+        "updated_at": "2026-12-17T03:00:07+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 417.91,
+        "price": 418.02,
         "range_today": 21.16,
         "range_vs_adr": 0.736,
         "spike_flag": false,
-        "updated_at": "2026-12-17T02:58:02+09:00"
+        "updated_at": "2026-12-17T03:00:07+09:00"
       },
       "events": {
         "in_event_window": false,
