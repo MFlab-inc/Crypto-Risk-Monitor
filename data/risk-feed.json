@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-17T20:16:57+09:00",
-    "generated_intraday": "2026-12-18T00:53:10+09:00",
-    "generated_calendar": "2026-12-18T00:53:10+09:00",
+    "generated_intraday": "2026-12-18T00:58:02+09:00",
+    "generated_calendar": "2026-12-18T00:58:02+09:00",
     "session_date": "2026-12-16",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,14 +77,14 @@
       "change_pct": -0.29
     },
     "us10y": {
-      "value": 4.959,
-      "change": 0.064,
-      "change_pct": 1.31
+      "value": 4.965,
+      "change": 0.07,
+      "change_pct": 1.43
     },
     "vix": {
-      "value": 21.3,
-      "change": -2.47,
-      "change_pct": -10.39
+      "value": 21.2,
+      "change": -2.57,
+      "change_pct": -10.81
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 45484.1,
+        "price": 45489.47,
         "range_today": 2433.5,
         "range_vs_adr": 0.696,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:53:10+09:00"
+        "updated_at": "2026-12-18T00:58:02+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1466.33,
+        "price": 1465,
         "range_today": 139.06,
         "range_vs_adr": 1.327,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:53:10+09:00"
+        "updated_at": "2026-12-18T00:58:02+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 439.8,
+        "price": 439.9,
         "range_today": 16.21,
         "range_vs_adr": 0.561,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:53:10+09:00"
+        "updated_at": "2026-12-18T00:58:02+09:00"
       },
       "events": {
         "in_event_window": false,
