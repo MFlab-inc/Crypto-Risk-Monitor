@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-17T20:16:57+09:00",
-    "generated_intraday": "2026-12-18T00:03:05+09:00",
-    "generated_calendar": "2026-12-18T00:03:05+09:00",
+    "generated_intraday": "2026-12-18T00:05:03+09:00",
+    "generated_calendar": "2026-12-18T00:05:03+09:00",
     "session_date": "2026-12-16",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,17 +74,17 @@
     "dxy": {
       "value": 106.38,
       "change": -0.24,
-      "change_pct": -0.22
+      "change_pct": -0.23
     },
     "us10y": {
-      "value": 4.983,
-      "change": 0.088,
-      "change_pct": 1.8
+      "value": 4.975,
+      "change": 0.08,
+      "change_pct": 1.63
     },
     "vix": {
-      "value": 21.37,
-      "change": -2.4,
-      "change_pct": -10.1
+      "value": 21.4,
+      "change": -2.37,
+      "change_pct": -9.97
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 46178.54,
-        "range_today": 2388.86,
-        "range_vs_adr": 0.683,
+        "price": 46078.36,
+        "range_today": 2433.5,
+        "range_vs_adr": 0.696,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:03:05+09:00"
+        "updated_at": "2026-12-18T00:05:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1489.34,
+        "price": 1487.08,
         "range_today": 139.06,
         "range_vs_adr": 1.327,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:03:05+09:00"
+        "updated_at": "2026-12-18T00:05:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 444.6,
+        "price": 442.8,
         "range_today": 16.21,
         "range_vs_adr": 0.561,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:03:05+09:00"
+        "updated_at": "2026-12-18T00:05:03+09:00"
       },
       "events": {
         "in_event_window": false,
