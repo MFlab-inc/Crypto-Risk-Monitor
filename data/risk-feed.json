@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-17T20:16:57+09:00",
-    "generated_intraday": "2026-12-17T20:29:02+09:00",
-    "generated_calendar": "2026-12-17T20:29:02+09:00",
+    "generated_intraday": "2026-12-17T20:35:03+09:00",
+    "generated_calendar": "2026-12-17T20:35:03+09:00",
     "session_date": "2026-12-16",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 106.26,
-      "change": -0.36,
-      "change_pct": -0.34
+      "value": 106.28,
+      "change": -0.34,
+      "change_pct": -0.32
     },
     "us10y": {
       "value": 4.895,
@@ -82,9 +82,9 @@
       "change_pct": 1.16
     },
     "vix": {
-      "value": 22.02,
-      "change": -1.75,
-      "change_pct": -7.36
+      "value": 22.04,
+      "change": -1.73,
+      "change_pct": -7.28
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 45742.75,
+        "price": 45698.05,
         "range_today": 1994.95,
         "range_vs_adr": 0.57,
         "spike_flag": false,
-        "updated_at": "2026-12-17T20:29:02+09:00"
+        "updated_at": "2026-12-17T20:35:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1433.73,
+        "price": 1430,
         "range_today": 86.85,
         "range_vs_adr": 0.829,
         "spike_flag": false,
-        "updated_at": "2026-12-17T20:29:02+09:00"
+        "updated_at": "2026-12-17T20:35:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -166,7 +166,7 @@
         "range_today": 8.71,
         "range_vs_adr": 0.301,
         "spike_flag": false,
-        "updated_at": "2026-12-17T20:29:02+09:00"
+        "updated_at": "2026-12-17T20:35:03+09:00"
       },
       "events": {
         "in_event_window": false,
