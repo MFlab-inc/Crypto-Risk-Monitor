@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-17T20:16:57+09:00",
-    "generated_intraday": "2026-12-18T02:35:07+09:00",
-    "generated_calendar": "2026-12-18T02:35:07+09:00",
+    "generated_intraday": "2026-12-18T02:53:03+09:00",
+    "generated_calendar": "2026-12-18T02:53:03+09:00",
     "session_date": "2026-12-16",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,17 +74,17 @@
     "dxy": {
       "value": 106.18,
       "change": -0.44,
-      "change_pct": -0.41
+      "change_pct": -0.42
     },
     "us10y": {
-      "value": 4.975,
-      "change": 0.08,
-      "change_pct": 1.63
+      "value": 4.977,
+      "change": 0.082,
+      "change_pct": 1.68
     },
     "vix": {
-      "value": 20.9,
-      "change": -2.87,
-      "change_pct": -12.07
+      "value": 20.63,
+      "change": -3.14,
+      "change_pct": -13.21
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 46267.3,
+        "price": 46199.06,
         "range_today": 2539.43,
         "range_vs_adr": 0.726,
         "spike_flag": false,
-        "updated_at": "2026-12-18T02:35:07+09:00"
+        "updated_at": "2026-12-18T02:53:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1497.64,
+        "price": 1492.24,
         "range_today": 152.77,
         "range_vs_adr": 1.458,
         "spike_flag": false,
-        "updated_at": "2026-12-18T02:35:07+09:00"
+        "updated_at": "2026-12-18T02:53:03+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 445.5,
+        "price": 445.1,
         "range_today": 17.71,
         "range_vs_adr": 0.613,
         "spike_flag": false,
-        "updated_at": "2026-12-18T02:35:07+09:00"
+        "updated_at": "2026-12-18T02:53:03+09:00"
       },
       "events": {
         "in_event_window": false,
