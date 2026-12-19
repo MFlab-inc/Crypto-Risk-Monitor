@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-18T19:49:57+09:00",
-    "generated_intraday": "2026-12-19T08:58:07+09:00",
+    "generated_intraday": "2026-12-19T09:00:09+09:00",
     "generated_calendar": "2026-12-19T08:58:07+09:00",
     "session_date": "2026-12-17",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
@@ -68,7 +68,9 @@
       "feed_staleness_warn_minutes": 120
     },
     "note": "暗号資産3銘柄の市場データと市場判定のみを配信する。口座・運用情報は含まない。事実データであり売買助言ではない。日足はUTC暦日区切り。intraday値は実行間隔+遅延分の古さを持ち得る。",
-    "errors": []
+    "errors": [
+      "intraday/calendar: Forex Factory 取得失敗: https://nfs.faireconomy.media/ff_calendar_thisweek.json: HTTP 429 / https://nfs.faireconomy.media/ff_calendar_nextweek.json: HTTP 404(前回ウィンドウ判定を保持)"
+    ]
   },
   "market": {
     "dxy": {
@@ -100,11 +102,11 @@
       "percentile_window": 365,
       "regime": "extreme",
       "intraday": {
-        "price": 45788.89,
+        "price": 45764.7,
         "range_today": 2404.2,
         "range_vs_adr": 0.696,
         "spike_flag": false,
-        "updated_at": "2026-12-19T08:58:07+09:00"
+        "updated_at": "2026-12-19T09:00:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +133,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1517.6,
+        "price": 1516.7,
         "range_today": 124.69,
         "range_vs_adr": 1.172,
         "spike_flag": false,
-        "updated_at": "2026-12-19T08:58:07+09:00"
+        "updated_at": "2026-12-19T09:00:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +164,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 443.2,
+        "price": 443,
         "range_today": 20.2,
         "range_vs_adr": 0.707,
         "spike_flag": false,
-        "updated_at": "2026-12-19T08:58:07+09:00"
+        "updated_at": "2026-12-19T09:00:09+09:00"
       },
       "events": {
         "in_event_window": false,
