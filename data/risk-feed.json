@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-21T21:22:40+09:00",
-    "generated_intraday": "2026-12-22T05:58:06+09:00",
-    "generated_calendar": "2026-12-22T05:58:06+09:00",
+    "generated_intraday": "2026-12-22T06:00:06+09:00",
+    "generated_calendar": "2026-12-22T06:00:06+09:00",
     "session_date": "2026-12-20",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,7 +74,7 @@
     "dxy": {
       "value": 106.19,
       "change": -0.1,
-      "change_pct": -0.1
+      "change_pct": -0.09
     },
     "us10y": {
       "value": 5.01,
@@ -82,9 +82,9 @@
       "change_pct": 0.62
     },
     "vix": {
-      "value": 16.95,
-      "change": -0.44,
-      "change_pct": -2.53
+      "value": 16.98,
+      "change": -0.41,
+      "change_pct": -2.36
     }
   },
   "pairs": {
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 44744.85,
+        "price": 44722.19,
         "range_today": 2004.66,
         "range_vs_adr": 0.588,
         "spike_flag": false,
-        "updated_at": "2026-12-22T05:58:06+09:00"
+        "updated_at": "2026-12-22T06:00:06+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -152,11 +152,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1470.91,
+        "price": 1471.15,
         "range_today": 84.39,
         "range_vs_adr": 0.764,
         "spike_flag": false,
-        "updated_at": "2026-12-22T05:58:06+09:00"
+        "updated_at": "2026-12-22T06:00:06+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -204,11 +204,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 437.5,
+        "price": 437.4,
         "range_today": 16.5,
         "range_vs_adr": 0.578,
         "spike_flag": false,
-        "updated_at": "2026-12-22T05:58:06+09:00"
+        "updated_at": "2026-12-22T06:00:06+09:00"
       },
       "events": {
         "in_event_window": false,
