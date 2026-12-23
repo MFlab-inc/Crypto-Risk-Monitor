@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-23T20:52:08+09:00",
-    "generated_intraday": "2026-12-24T00:29:08+09:00",
-    "generated_calendar": "2026-12-24T00:29:08+09:00",
+    "generated_intraday": "2026-12-24T00:35:09+09:00",
+    "generated_calendar": "2026-12-24T00:35:09+09:00",
     "session_date": "2026-12-22",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,17 +74,17 @@
     "dxy": {
       "value": 106.45,
       "change": 0.29,
-      "change_pct": 0.27
+      "change_pct": 0.28
     },
     "us10y": {
-      "value": 5.028,
-      "change": 0.018,
-      "change_pct": 0.36
+      "value": 5.022,
+      "change": 0.012,
+      "change_pct": 0.24
     },
     "vix": {
-      "value": 16.76,
-      "change": -0.24,
-      "change_pct": -1.41
+      "value": 17.21,
+      "change": 0.21,
+      "change_pct": 1.24
     }
   },
   "pairs": {
@@ -100,37 +100,16 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 46324.7,
+        "price": 46381.42,
         "range_today": 2014.07,
         "range_vs_adr": 0.568,
         "spike_flag": false,
-        "updated_at": "2026-12-24T00:29:08+09:00"
+        "updated_at": "2026-12-24T00:35:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-23T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core PCE Price Index m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-23T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Final GDP q/q",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          }
-        ]
+        "next_48h": []
       },
       "flags": {
         "no_new_grid": true,
@@ -152,37 +131,16 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1491.91,
+        "price": 1492.41,
         "range_today": 66.36,
         "range_vs_adr": 0.579,
         "spike_flag": false,
-        "updated_at": "2026-12-24T00:29:08+09:00"
+        "updated_at": "2026-12-24T00:35:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-23T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core PCE Price Index m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-23T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Final GDP q/q",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          }
-        ]
+        "next_48h": []
       },
       "flags": {
         "no_new_grid": true,
@@ -204,37 +162,16 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 446.6,
+        "price": 447.1,
         "range_today": 17.4,
         "range_vs_adr": 0.594,
         "spike_flag": false,
-        "updated_at": "2026-12-24T00:29:08+09:00"
+        "updated_at": "2026-12-24T00:35:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-23T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core PCE Price Index m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-23T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Final GDP q/q",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          }
-        ]
+        "next_48h": []
       },
       "flags": {
         "no_new_grid": true,
