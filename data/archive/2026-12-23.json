@@ -1,6 +1,6 @@
 {
   "session_date": "2026-12-23",
-  "generated_at": "2026-12-24T13:48:11+09:00",
+  "generated_at": "2026-12-24T20:58:04+09:00",
   "market": {
     "dxy": {
       "value": 106.23,
@@ -13,9 +13,9 @@
       "change_pct": 0.34
     },
     "vix": {
-      "value": 15.68,
-      "change": -1.67,
-      "change_pct": -9.63
+      "value": 15.55,
+      "change": -0.13,
+      "change_pct": -0.83
     }
   },
   "pairs": {
