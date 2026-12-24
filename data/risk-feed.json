@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-24T13:48:11+09:00",
-    "generated_intraday": "2026-12-24T17:23:05+09:00",
-    "generated_calendar": "2026-12-24T17:23:05+09:00",
+    "generated_intraday": "2026-12-24T17:29:06+09:00",
+    "generated_calendar": "2026-12-24T17:29:06+09:00",
     "session_date": "2026-12-23",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 106.28,
-      "change": -0.09,
-      "change_pct": -0.09
+      "value": 106.3,
+      "change": -0.07,
+      "change_pct": -0.07
     },
     "us10y": {
       "value": 5.028,
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 48079.33,
-        "range_today": 1208.04,
-        "range_vs_adr": 0.377,
+        "price": 48058.95,
+        "range_today": 1250.48,
+        "range_vs_adr": 0.39,
         "spike_flag": false,
-        "updated_at": "2026-12-24T17:23:05+09:00"
+        "updated_at": "2026-12-24T17:29:06+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -131,11 +131,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 1564.71,
+        "price": 1562.18,
         "range_today": 44.97,
         "range_vs_adr": 0.415,
         "spike_flag": false,
-        "updated_at": "2026-12-24T17:23:05+09:00"
+        "updated_at": "2026-12-24T17:29:06+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +162,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 462.2,
-        "range_today": 10.2,
-        "range_vs_adr": 0.378,
+        "price": 462.9,
+        "range_today": 11.5,
+        "range_vs_adr": 0.427,
         "spike_flag": false,
-        "updated_at": "2026-12-24T17:23:05+09:00"
+        "updated_at": "2026-12-24T17:29:06+09:00"
       },
       "events": {
         "in_event_window": false,
