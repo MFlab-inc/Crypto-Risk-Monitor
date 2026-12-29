@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-29T22:08:11+09:00",
-    "generated_intraday": "2026-12-30T03:58:24+09:00",
-    "generated_calendar": "2026-12-30T03:58:24+09:00",
+    "generated_intraday": "2026-12-30T04:00:17+09:00",
+    "generated_calendar": "2026-12-30T04:00:17+09:00",
     "session_date": "2026-12-28",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,8 +72,8 @@
   },
   "market": {
     "dxy": {
-      "value": 106.76,
-      "change": 0.36,
+      "value": 106.77,
+      "change": 0.37,
       "change_pct": 0.34
     },
     "us10y": {
@@ -100,15 +100,27 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 47964.67,
+        "price": 47956.82,
         "range_today": 1507.98,
         "range_vs_adr": 0.634,
         "spike_flag": false,
-        "updated_at": "2026-12-30T03:58:24+09:00"
+        "updated_at": "2026-12-30T04:00:17+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-31T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Meeting Minutes",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-30T04:00:00+09:00",
+            "window_end_jst": "2026-12-31T06:00:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-31T04:00:00+09:00",
@@ -128,7 +140,8 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol"
+          "regime:highvol",
+          "event:FOMC Meeting Minutes"
         ]
       }
     },
@@ -144,15 +157,27 @@
       "percentile_window": 365,
       "regime": "caution",
       "intraday": {
-        "price": 1533.99,
+        "price": 1533.51,
         "range_today": 60.03,
         "range_vs_adr": 0.722,
         "spike_flag": false,
-        "updated_at": "2026-12-30T03:58:24+09:00"
+        "updated_at": "2026-12-30T04:00:17+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-31T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Meeting Minutes",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-30T04:00:00+09:00",
+            "window_end_jst": "2026-12-31T06:00:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-31T04:00:00+09:00",
@@ -169,9 +194,11 @@
         ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:FOMC Meeting Minutes"
+        ]
       }
     },
     "BNBUSD": {
@@ -186,15 +213,27 @@
       "percentile_window": 365,
       "regime": "caution",
       "intraday": {
-        "price": 457.7,
+        "price": 457.6,
         "range_today": 9.1,
         "range_vs_adr": 0.514,
         "spike_flag": false,
-        "updated_at": "2026-12-30T03:58:24+09:00"
+        "updated_at": "2026-12-30T04:00:17+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-31T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Meeting Minutes",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-30T04:00:00+09:00",
+            "window_end_jst": "2026-12-31T06:00:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-31T04:00:00+09:00",
@@ -211,9 +250,11 @@
         ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:FOMC Meeting Minutes"
+        ]
       }
     }
   }
