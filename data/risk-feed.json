@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-30T13:48:24+09:00",
-    "generated_intraday": "2026-12-30T14:05:07+09:00",
-    "generated_calendar": "2026-12-30T14:05:07+09:00",
+    "generated_intraday": "2026-12-30T14:23:07+09:00",
+    "generated_calendar": "2026-12-30T14:23:07+09:00",
     "session_date": "2026-12-29",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -72,9 +72,9 @@
   },
   "market": {
     "dxy": {
-      "value": 106.81,
-      "change": 0.41,
-      "change_pct": 0.39
+      "value": 106.77,
+      "change": -0.04,
+      "change_pct": -0.04
     },
     "us10y": {
       "value": 5.064,
@@ -100,11 +100,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 48069.53,
-        "range_today": 748.63,
-        "range_vs_adr": 0.334,
+        "price": 48728.49,
+        "range_today": 1102.46,
+        "range_vs_adr": 0.492,
         "spike_flag": false,
-        "updated_at": "2026-12-30T14:05:07+09:00"
+        "updated_at": "2026-12-30T14:23:07+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -157,11 +157,11 @@
       "percentile_window": 365,
       "regime": "caution",
       "intraday": {
-        "price": 1548.02,
-        "range_today": 17.5,
-        "range_vs_adr": 0.22,
+        "price": 1575.28,
+        "range_today": 42.2,
+        "range_vs_adr": 0.532,
         "spike_flag": false,
-        "updated_at": "2026-12-30T14:05:07+09:00"
+        "updated_at": "2026-12-30T14:23:07+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -213,11 +213,11 @@
       "percentile_window": 365,
       "regime": "caution",
       "intraday": {
-        "price": 456.2,
-        "range_today": 5,
-        "range_vs_adr": 0.297,
+        "price": 460.9,
+        "range_today": 7.7,
+        "range_vs_adr": 0.458,
         "spike_flag": false,
-        "updated_at": "2026-12-30T14:05:07+09:00"
+        "updated_at": "2026-12-30T14:23:07+09:00"
       },
       "events": {
         "in_event_window": true,
