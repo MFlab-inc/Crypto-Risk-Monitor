@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-31T21:44:51+09:00",
-    "generated_intraday": "2027-01-01T06:16:08+09:00",
-    "generated_calendar": "2027-01-01T06:16:08+09:00",
+    "generated_intraday": "2027-01-01T06:23:06+09:00",
+    "generated_calendar": "2027-01-01T06:23:06+09:00",
     "session_date": "2026-12-30",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -68,9 +68,7 @@
       "feed_staleness_warn_minutes": 120
     },
     "note": "暗号資産3銘柄の市場データと市場判定のみを配信する。口座・運用情報は含まない。事実データであり売買助言ではない。日足はUTC暦日区切り。intraday値は実行間隔+遅延分の古さを持ち得る。",
-    "errors": [
-      "intraday/quote: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON(前回値保持)"
-    ]
+    "errors": []
   },
   "market": {
     "dxy": {
@@ -102,11 +100,11 @@
       "percentile_window": 365,
       "regime": "highvol",
       "intraday": {
-        "price": 49269.13,
+        "price": 49434.7,
         "range_today": 2817.62,
         "range_vs_adr": 1.294,
         "spike_flag": false,
-        "updated_at": "2027-01-01T06:05:06+09:00"
+        "updated_at": "2027-01-01T06:23:06+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -133,11 +131,11 @@
       "percentile_window": 365,
       "regime": "caution",
       "intraday": {
-        "price": 1587.03,
+        "price": 1595.7,
         "range_today": 82.48,
         "range_vs_adr": 1.042,
         "spike_flag": false,
-        "updated_at": "2027-01-01T06:05:06+09:00"
+        "updated_at": "2027-01-01T06:23:06+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -162,11 +160,11 @@
       "percentile_window": 365,
       "regime": "caution",
       "intraday": {
-        "price": 460.7,
+        "price": 462.2,
         "range_today": 19.8,
         "range_vs_adr": 1.206,
         "spike_flag": false,
-        "updated_at": "2027-01-01T06:05:06+09:00"
+        "updated_at": "2027-01-01T06:23:06+09:00"
       },
       "events": {
         "in_event_window": false,
